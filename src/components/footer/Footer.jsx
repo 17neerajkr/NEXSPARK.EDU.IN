@@ -9,10 +9,10 @@ const Footer = () => {
                 <div className="flex flex-col items-start">
                     <Link to="/" className="text-3xl font-semibold text-neutral-200 flex items-center gap-x-2 mb-4">
                         <FiBookOpen size={36} />
-                        LearnHub
+                        NexSpark
                     </Link>
                     <p className="text-sm">
-                        The best place to discover new learning resources, books, and courses.
+                      Unlock the power of AI tools and Programming to create your own world .
                     </p>
                 </div>
 
@@ -76,7 +76,7 @@ const Footer = () => {
 
             {/* Footer Bottom Section */}
             <div className="text-center text-sm mt-8 border-t border-neutral-700 pt-8">
-                <p className="text-neutral-400">&copy; 2025 LearnHub. All rights reserved.</p>
+                <p className="text-neutral-400">&copy; 2025 NexSpark. All rights reserved.</p>
             </div>
         </footer>
     );

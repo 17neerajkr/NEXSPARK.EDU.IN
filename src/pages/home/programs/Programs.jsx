@@ -9,9 +9,11 @@ const Programs = () => {
         <div className='w-full md:px-16 sm:px-10 px-4 space-y-8'>
             {/* Top Section */}
             <div className="w-full flex items-center justify-between">
-                <h2 className="text-2xl font-bold text-neutral-800">
-                    Featured Programs
+                <h2 className="text-2xl font-bold text-neutral-800 color-red">
+                    Featured programs 
+                    
                 </h2>
+
                 <div className="flex items-center gap-4">
                     <Link to="/category" className='flex items-center gap-2 text-sm font-semibold text-neutral-800 hover:text-sky-800 cursor-pointer ease-in-out duration-300'>
                         View All <FaAnglesRight />

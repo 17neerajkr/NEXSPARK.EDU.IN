@@ -7,6 +7,10 @@ import Detail from "./pages/detail/Detail"
 import EnrollPrograms from "./pages/enroll/EnrollPrograms"
 import SignIn from "./pages/account/signin/SignIn"
 import Signup from "./pages/account/signup/Signup"
+import Hero from "./pages/home/hero/Hero"
+import About from "./pages/about/About"
+import ContactPage from "./pages/Contact/contact"
+import Resources from "./pages/enroll/tabcontent/Resources"
 
 function App() {
   return (
@@ -31,8 +35,19 @@ function App() {
             <Route path="/program/detail" element={<Detail />} />
             <Route path="/programs/enroll-programs-title" element={<EnrollPrograms />} />
 
-          </Routes>
 
+            {/* About */}
+            <Route path="/about" element={<About />} />
+
+
+             {/* contact */}
+            <Route path="/contact" element={<ContactPage />} />
+
+            {/* resources */}
+            <Route path="/resources" element={<Resources />} />
+        
+
+          </Routes>
           {/* Footer Section */}
           <Footer />
         </main>

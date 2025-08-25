@@ -1,7 +1,6 @@
 import React from 'react'
 import PageTopBanner from '../../components/pagetop/PageTopBanner'
 import VideoPlayer from '../../components/player/VideoPlayer'
-
 import DemoVideo from "../../assets/demo.mp4";
 import Description from './description';
 import { Link } from 'react-router-dom';

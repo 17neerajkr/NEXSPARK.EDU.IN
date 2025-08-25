@@ -28,7 +28,7 @@ const Category = () => {
                     gradientFrom={'from-indigo-500/20'}
                     gradientVia={'via-sky-700/20 via-20%'}
                     gradientTo={'to-purple-700/30'}
-                    title={'React Js'}
+                    title={'Soft Skill'}
                     description={'Explore the world of mobile app development with the best resources and courses available.'}
                 />
                 <CategoryCard
@@ -36,7 +36,7 @@ const Category = () => {
                     gradientFrom={'from-pink-500/20'}
                     gradientVia={'via-purple-700/20 via-20%'}
                     gradientTo={'to-indigo-700/30'}
-                    title={'Mobile Development'}
+                    title={'Basic Programming'}
                     description={'Explore the world of mobile app development with the best resources and courses available.'}
                 />
                 <CategoryCard
@@ -44,7 +44,7 @@ const Category = () => {
                     gradientFrom={'from-pink-500/20'}
                     gradientVia={'via-indigo-700/20 via-20%'}
                     gradientTo={'to-purple-700/30'}
-                    title={'Web Development'}
+                    title={'Prompt Engineering'}
                     description={'Explore the world of mobile app development with the best resources and courses available.'}
                 />
                 <CategoryCard

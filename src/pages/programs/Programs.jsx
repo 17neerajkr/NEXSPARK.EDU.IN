@@ -22,10 +22,10 @@ const Programs = () => {
                     {/* Filter or sort section */}
                     <select className="max-w-sm w-fit rounded-lg px-3 h-12 bg-transparent focus:bg-sky-500/5 border border-neutral-300 focus:border-sky-500 outline-none ease-in-out duration-300">
                         <option value="all">All Categories</option>
-                        <option value="web">Web Development</option>
-                        <option value="data">Data Science</option>
-                        <option value="mobile">Mobile Development</option>
-                        <option value="design">Design</option>
+                        <option value="web">Soft Skill</option>
+                        <option value="data">Basic Programing</option>
+                        <option value="mobile">Prompt Engineering</option>
+                        <option value="design">AI Intelligance</option>
                     </select>
                 </div>
 
